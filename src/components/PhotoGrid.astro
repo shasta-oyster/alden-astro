@@ -3,12 +3,26 @@ import 'glightbox/dist/css/glightbox.css';
 import '../styles/glightbox-custom.css';
 import { Image } from 'astro:assets';
 import type { Image as ImageType } from '../data/galleryData';
+import KnifeModal from './KnifeModal.astro';
 
 interface Props {
 	images: ImageType[];
+	/** All images in the gallery (needed to group by knifeId for the modal) */
+	allImages?: ImageType[];
+	/** When true, treat items as Available knives and open the custom modal */
+	isAvailable?: boolean;
 }
 
-const { images } = Astro.props;
+const { images, allImages = images, isAvailable = false } = Astro.props;
+
+// Build a map of knifeId → all image srcs for that knife
+const knifeGroups: Record<string, string[]> = {};
+for (const img of allImages) {
+	if (img.knifeId) {
+		if (!knifeGroups[img.knifeId]) knifeGroups[img.knifeId] = [];
+		knifeGroups[img.knifeId].push(img.src.src);
+	}
+}
 ---
 
 <section id="photo-grid" class="relative w-full mx-auto overflow-hidden">
@@ -16,10 +30,19 @@ const { images } = Astro.props;
 		images.map((image) => (
 			<a
 				href={image.src.src}
-				class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10"
+				class={`photo-item absolute transition-transform hover:scale-[1.02] hover:z-10 ${
+					isAvailable ? 'knife-item' : 'glightbox'
+				}`}
 				data-gallery="gallery1"
 				data-type="image"
-				data-glightbox={image.description ? `title: ${image.description}` : undefined}
+				data-glightbox={
+					!isAvailable && image.description ? `title: ${image.description}` : undefined
+				}
+				data-knife-id={image.knifeId}
+				data-title={image.title}
+				data-price={image.price || ''}
+				data-description={image.description}
+				data-images={image.knifeId ? knifeGroups[image.knifeId]?.join('|') : ''}
 			>
 				<Image
 					src={image.src}
@@ -35,6 +58,24 @@ const { images } = Astro.props;
 	}
 </section>
 
+{isAvailable && <KnifeModal />}
+
 <script>
 	import '../scripts/photo-grid';
+
+	// Available-knife click handler
+	document.addEventListener('click', (e) => {
+		const item = (e.target as HTMLElement).closest('.knife-item') as HTMLElement | null;
+		if (!item) return;
+		e.preventDefault();
+
+		const images = (item.dataset.images || '').split('|').filter(Boolean);
+		const title = item.dataset.title || '';
+		const price = item.dataset.price || '';
+		const description = item.dataset.description || '';
+
+		if ((window as any).openKnifeModal && images.length) {
+			(window as any).openKnifeModal({ images, title, price, description });
+		}
+	});
 </script>

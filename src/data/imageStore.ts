@@ -161,6 +161,9 @@ const createImageDataFor = (imagePath: string, img: GalleryImage): Image => {
 		title: img.meta.title,
 		description: img.meta.description,
 		collections: img.meta.collections,
+		price: img.meta.price,
+		knifeId: img.meta.knifeId,
+		isFeature: img.meta.isFeature,
 	};
 };
 

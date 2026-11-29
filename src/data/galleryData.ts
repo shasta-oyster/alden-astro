@@ -41,11 +41,17 @@ export interface GalleryImage {
  * @property {string} title - Title of the image
  * @property {string} description - Detailed description of the image
  * @property {string[]} collections - Array of collection IDs the image belongs to
+ * @property {string} [price] - Optional price for available knives
+ * @property {string} [knifeId] - Optional ID grouping multiple photos of the same knife
+ * @property {boolean} [isFeature] - Whether this is the feature image shown in the Available grid
  */
 export interface Meta {
 	title: string;
 	description: string;
 	collections: string[];
+	price?: string;
+	knifeId?: string;
+	isFeature?: boolean;
 }
 
 /**
@@ -74,12 +80,18 @@ export interface ImageExif {
  * @property {string} alt - Alt text for accessibility
  * @property {string} description - Detailed description of the image
  * @property {string[]} collections - Array of collection IDs the image belongs to
+ * @property {string} [price] - Optional price for available knives
+ * @property {string} [knifeId] - Optional ID grouping multiple photos of the same knife
+ * @property {boolean} [isFeature] - Whether this is the feature image shown in the Available grid
  */
 export interface Image {
 	src: ImageMetadata;
 	title: string;
 	description: string;
 	collections: string[];
+	price?: string;
+	knifeId?: string;
+	isFeature?: boolean;
 }
 
 /**

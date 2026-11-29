@@ -1,0 +1,105 @@
+---
+// KnifeModal.astro – client-side modal for Available knives
+// Expects data attributes on the triggering .photo-item elements
+---
+
+<div id="knife-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+	<div class="relative flex max-h-[90vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl md:flex-row">
+		<!-- Photo slider -->
+		<div class="relative flex-1 bg-gray-100">
+			<img id="modal-image" src="" alt="" class="h-full w-full object-contain" />
+			<button id="modal-prev" class="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white">
+				‹
+			</button>
+			<button id="modal-next" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white">
+				›
+			</button>
+		</div>
+
+		<!-- Details -->
+		<div class="flex w-full flex-col justify-between p-6 md:w-96">
+			<div>
+				<h2 id="modal-title" class="font-serif text-3xl font-bold text-gray-900"></h2>
+				<p id="modal-price" class="mt-2 text-2xl font-semibold text-amber-600"></p>
+				<p id="modal-description" class="mt-4 text-gray-600 leading-relaxed"></p>
+			</div>
+			<a
+				id="modal-inquire"
+				href="/about"
+				class="mt-6 inline-block rounded-md bg-gray-900 px-6 py-3 text-center text-white hover:bg-gray-800"
+			>
+				Inquire
+			</a>
+		</div>
+
+		<button id="modal-close" class="absolute right-4 top-4 text-2xl text-gray-500 hover:text-gray-900">
+			×
+		</button>
+	</div>
+</div>
+
+<script>
+	const modal = document.getElementById('knife-modal') as HTMLElement;
+	const modalImage = document.getElementById('modal-image') as HTMLImageElement;
+	const modalTitle = document.getElementById('modal-title') as HTMLElement;
+	const modalPrice = document.getElementById('modal-price') as HTMLElement;
+	const modalDesc = document.getElementById('modal-description') as HTMLElement;
+	const modalInquire = document.getElementById('modal-inquire') as HTMLAnchorElement;
+	const btnPrev = document.getElementById('modal-prev') as HTMLButtonElement;
+	const btnNext = document.getElementById('modal-next') as HTMLButtonElement;
+	const btnClose = document.getElementById('modal-close') as HTMLButtonElement;
+
+	let currentImages: string[] = [];
+	let currentIndex = 0;
+
+	function openModal(data: {
+		images: string[];
+		title: string;
+		price?: string;
+		description: string;
+	}) {
+		currentImages = data.images;
+		currentIndex = 0;
+		modalTitle.textContent = data.title;
+		modalPrice.textContent = data.price || '';
+		modalDesc.textContent = data.description;
+		modalInquire.href = '/about';
+		updateImage();
+		modal.classList.remove('hidden');
+		modal.classList.add('flex');
+		document.body.style.overflow = 'hidden';
+	}
+
+	function closeModal() {
+		modal.classList.add('hidden');
+		modal.classList.remove('flex');
+		document.body.style.overflow = '';
+	}
+
+	function updateImage() {
+		if (currentImages.length) {
+			modalImage.src = currentImages[currentIndex];
+		}
+	}
+
+	btnPrev.addEventListener('click', () => {
+		currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+		updateImage();
+	});
+
+	btnNext.addEventListener('click', () => {
+		currentIndex = (currentIndex + 1) % currentImages.length;
+		updateImage();
+	});
+
+	btnClose.addEventListener('click', closeModal);
+	modal.addEventListener('click', (e) => {
+		if (e.target === modal) closeModal();
+	});
+	document.addEventListener('keydown', (e) => {
+		if (e.key === 'Escape') closeModal();
+	});
+
+	// Expose for PhotoGrid script
+	(window as any).openKnifeModal = openModal;
+</script>

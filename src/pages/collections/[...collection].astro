@@ -9,7 +9,15 @@ const allCollection = {
 };
 const collections = [allCollection, ...(await getCollections())];
 const { collection } = Astro.params;
-const images = await getImages(collection ? { collection } : {});
+const allImages = await getImages(); // full set so we can group by knifeId
+let images = collection ? await getImages({ collection }) : allImages;
+
+const isAvailable = collection === 'available';
+if (isAvailable) {
+	// Only show feature images in the Available grid
+	images = images.filter((img) => img.isFeature);
+}
+
 const base = import.meta.env.BASE_URL;
 
 export const getStaticPaths = async () => {
@@ -49,7 +57,7 @@ export const getStaticPaths = async () => {
 				</div>
 			</div>
 
-			<PhotoGrid images={images} />
+			<PhotoGrid images={images} allImages={allImages} isAvailable={isAvailable} />
 		</div>
 	</section>
 </MainLayout>
