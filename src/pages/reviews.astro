@@ -1,0 +1,88 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const reviews = [
+	{
+		text: "My young friend, Alden Cole, is already a premier knife maker in his own right. His hand made blades, handles and leather sheathes are from his own hand. I have one of these. It is the best knife I have ever owned. Great work, my friend!",
+		author: "M.T."
+	},
+	{
+		text: "Hey Alden, we picked the knives up today, they are just great. Thanks for such a nice product. You do an amazing job. Thanks",
+		author: "G.B."
+	},
+	{
+		text: "WOW!!!! Freaking love it! Thank you very much",
+		author: "C.H."
+	},
+	{
+		text: "I ended up down on the property over the weekend when the knife came in it looks awesome it will get lots of use and will get handed down to my boys when I can no longer use it.",
+		author: "M.M."
+	},
+	{
+		text: "Got my knife! It is just lovely. I’ve never used a knife like this one, but I like the way it feels in my hand. Very nice. Thank you!",
+		author: "S.M."
+	},
+	{
+		text: "Very nice! Thank you for you hard work, my son will really like it and put it to good use in his travels in the Marines.",
+		author: "J.O."
+	},
+	{
+		text: "Hey! Look what I just received! Absolutely beautiful job, Alden. Thank you so much for a job well done!",
+		author: "R. S."
+	},
+	{
+		text: "Got one for Christmas. Beautiful knife and excellent quality!",
+		author: "A.C."
+	},
+	{
+		text: "Got the knives they look great!! Very impressive craftsmanship.",
+		author: "J.L."
+	},
+	{
+		text: "I bought one of Alden's knifes close to a year ago and I've skinned a possum, cleaned 5 ducks, and two grouse with it so far and it's still razor sharp. It's very well made and I can tell it's going to last a lifetime. So don't hesitate to buy one of his beautiful custom knifes!",
+		author: "Z."
+	},
+	{
+		text: "Well I used the knife today slicing and dicing various food items, and I must say I am very impressed! It’s by far the best knife I have ever used. Just wanted to give you a little feedback.",
+		author: "R.S."
+	},
+	{
+		text: "Hey Alden! Just wanted to let you know knives arrived today. Couldn't be happier. Great job! I can't imagine after seeing these I or people I know will be done buying knives from you. Thanks.",
+		author: "J.K."
+	},
+	{
+		text: "I wanted to let you know I received the knife on Monday. It is just what I was wanting. The size is perfect and the handle feels great. I also really appreciate the paperwork with all the info included on the blade steel etc. I'm looking forward to many years of use from this fine tool.",
+		author: "S. M."
+	},
+	{
+		text: "These Chef knifes are the real deal, if you are on the fence get off and buy one! We have had the one pictured for a little over 2 weeks and it is the only kitchen knife that makes it out of the drawer most days. We could not be more pleased with how it performs and I really like the Iron wood handle that I selected. Thanks Alden for a great product!",
+		author: "R.G."
+	},
+	{
+		text: "I’ve bought 4 knives from him and they’re my go to knife this year I’ve done a bear, a bull elk, and 3 deer with one and my beaver skinner he made me last year has done over 50 beavers!! These knives are a perfect field blade as they hold a edge and get super sharp.",
+		author: "J.L."
+	}
+];
+---
+
+<MainLayout>
+	<section class="pt-32 pb-20">
+		<div class="container-custom">
+			<div class="max-w-3xl mx-auto text-center mb-16">
+				<h1 class="text-4xl md:text-5xl font-bold mb-4">Reviews</h1>
+				<p class="text-lg text-gray-600">What customers are saying about Alden Cole handmade knives.</p>
+			</div>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+				{reviews.map((review) => (
+					<div class="bg-gray-50 p-6 rounded-lg border-l-4 border-amber-600">
+						<blockquote class="italic text-gray-700 leading-relaxed mb-4">
+							“{review.text}”
+						</blockquote>
+						<p class="font-semibold text-right text-amber-800">— {review.author}</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+</MainLayout>

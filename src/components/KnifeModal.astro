@@ -8,10 +8,20 @@
 		<!-- Photo slider -->
 		<div class="relative flex-1 bg-gray-100">
 			<img id="modal-image" src="" alt="" class="h-full w-full object-contain" />
-			<button id="modal-prev" class="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white">
+			<button
+				id="modal-prev"
+				type="button"
+				class="absolute left-2 top-1/2 z-10 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white"
+				aria-label="Previous image"
+			>
 				‹
 			</button>
-			<button id="modal-next" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white">
+			<button
+				id="modal-next"
+				type="button"
+				class="absolute right-2 top-1/2 z-10 -translate-y-1/2 rounded-full bg-white/80 p-2 shadow hover:bg-white"
+				aria-label="Next image"
+			>
 				›
 			</button>
 		</div>
@@ -32,74 +42,110 @@
 			</a>
 		</div>
 
-		<button id="modal-close" class="absolute right-4 top-4 text-2xl text-gray-500 hover:text-gray-900">
+		<button id="modal-close" type="button" class="absolute right-4 top-4 z-10 text-2xl text-gray-500 hover:text-gray-900" aria-label="Close">
 			×
 		</button>
 	</div>
 </div>
 
 <script>
-	const modal = document.getElementById('knife-modal') as HTMLElement;
-	const modalImage = document.getElementById('modal-image') as HTMLImageElement;
-	const modalTitle = document.getElementById('modal-title') as HTMLElement;
-	const modalPrice = document.getElementById('modal-price') as HTMLElement;
-	const modalDesc = document.getElementById('modal-description') as HTMLElement;
-	const modalInquire = document.getElementById('modal-inquire') as HTMLAnchorElement;
-	const btnPrev = document.getElementById('modal-prev') as HTMLButtonElement;
-	const btnNext = document.getElementById('modal-next') as HTMLButtonElement;
-	const btnClose = document.getElementById('modal-close') as HTMLButtonElement;
+	function initKnifeModal() {
+		const modal = document.getElementById('knife-modal') as HTMLElement | null;
+		const modalImage = document.getElementById('modal-image') as HTMLImageElement | null;
+		const modalTitle = document.getElementById('modal-title') as HTMLElement | null;
+		const modalPrice = document.getElementById('modal-price') as HTMLElement | null;
+		const modalDesc = document.getElementById('modal-description') as HTMLElement | null;
+		const modalInquire = document.getElementById('modal-inquire') as HTMLAnchorElement | null;
+		const btnPrev = document.getElementById('modal-prev') as HTMLButtonElement | null;
+		const btnNext = document.getElementById('modal-next') as HTMLButtonElement | null;
+		const btnClose = document.getElementById('modal-close') as HTMLButtonElement | null;
 
-	let currentImages: string[] = [];
-	let currentIndex = 0;
-
-	function openModal(data: {
-		images: string[];
-		title: string;
-		price?: string;
-		description: string;
-	}) {
-		currentImages = data.images;
-		currentIndex = 0;
-		modalTitle.textContent = data.title;
-		modalPrice.textContent = data.price || '';
-		modalDesc.textContent = data.description;
-		modalInquire.href = '/about';
-		updateImage();
-		modal.classList.remove('hidden');
-		modal.classList.add('flex');
-		document.body.style.overflow = 'hidden';
-	}
-
-	function closeModal() {
-		modal.classList.add('hidden');
-		modal.classList.remove('flex');
-		document.body.style.overflow = '';
-	}
-
-	function updateImage() {
-		if (currentImages.length) {
-			modalImage.src = currentImages[currentIndex];
+		if (!modal || !modalImage || !btnPrev || !btnNext || !btnClose) {
+			console.warn('Knife modal elements missing');
+			return;
 		}
+
+		let currentImages: string[] = [];
+		let currentIndex = 0;
+
+		function updateArrows() {
+			const show = currentImages.length > 1;
+			btnPrev!.style.display = show ? '' : 'none';
+			btnNext!.style.display = show ? '' : 'none';
+		}
+
+		function updateImage() {
+			if (currentImages.length && modalImage) {
+				modalImage.src = currentImages[currentIndex];
+				modalImage.alt = modalTitle?.textContent || '';
+			}
+			updateArrows();
+		}
+
+		function openModal(data: {
+			images: string[];
+			title: string;
+			price?: string;
+			description: string;
+		}) {
+			currentImages = data.images.filter(Boolean);
+			currentIndex = 0;
+			if (modalTitle) modalTitle.textContent = data.title;
+			if (modalPrice) modalPrice.textContent = data.price || '';
+			if (modalDesc) modalDesc.textContent = data.description;
+			if (modalInquire) modalInquire.href = '/about';
+			updateImage();
+			modal.classList.remove('hidden');
+			modal.classList.add('flex');
+			document.body.style.overflow = 'hidden';
+		}
+
+		function closeModal() {
+			modal.classList.add('hidden');
+			modal.classList.remove('flex');
+			document.body.style.overflow = '';
+		}
+
+		function goPrev(e?: Event) {
+			e?.stopPropagation();
+			if (currentImages.length < 2) return;
+			currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+			updateImage();
+		}
+
+		function goNext(e?: Event) {
+			e?.stopPropagation();
+			if (currentImages.length < 2) return;
+			currentIndex = (currentIndex + 1) % currentImages.length;
+			updateImage();
+		}
+
+		btnPrev.addEventListener('click', goPrev);
+		btnNext.addEventListener('click', goNext);
+
+		btnClose.addEventListener('click', (e) => {
+			e.stopPropagation();
+			closeModal();
+		});
+
+		modal.addEventListener('click', (e) => {
+			if (e.target === modal) closeModal();
+		});
+
+		document.addEventListener('keydown', (e) => {
+			if (modal.classList.contains('hidden')) return;
+			if (e.key === 'Escape') closeModal();
+			if (e.key === 'ArrowLeft') goPrev();
+			if (e.key === 'ArrowRight') goNext();
+		});
+
+		// Expose for PhotoGrid script
+		(window as any).openKnifeModal = openModal;
 	}
 
-	btnPrev.addEventListener('click', () => {
-		currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
-		updateImage();
-	});
-
-	btnNext.addEventListener('click', () => {
-		currentIndex = (currentIndex + 1) % currentImages.length;
-		updateImage();
-	});
-
-	btnClose.addEventListener('click', closeModal);
-	modal.addEventListener('click', (e) => {
-		if (e.target === modal) closeModal();
-	});
-	document.addEventListener('keydown', (e) => {
-		if (e.key === 'Escape') closeModal();
-	});
-
-	// Expose for PhotoGrid script
-	(window as any).openKnifeModal = openModal;
+	if (document.readyState === 'loading') {
+		document.addEventListener('DOMContentLoaded', initKnifeModal);
+	} else {
+		initKnifeModal();
+	}
 </script>

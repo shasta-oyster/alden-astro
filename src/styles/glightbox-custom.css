@@ -15,6 +15,16 @@
 
 .glightbox-container .gslide-description {
 	max-width: 90%;
-	color: #ccc;
-	font-size: 0.875rem;
+	color: #333;
+	font-size: 0.95rem;
+	background: #fff;
+	padding: 0.75rem 1rem;
+	border-radius: 0 0 0.5rem 0.5rem;
+	text-align: center;
+}
+
+/* Prevent any leftover title from showing when we only want the description */
+.glightbox-container .gslide-title:empty,
+.glightbox-container .gslide-title {
+	display: none;
 }

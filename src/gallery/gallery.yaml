@@ -1,90 +1,654 @@
 collections:
-  - id: nature
-    name: Nature
-  - id: travel
-    name: Travel
-  - id: street
-    name: Street
+  - id: wild
+    name: In the Wild
+  - id: available
+    name: Available
+  - id: more
+    name: More
 images:
-  - path: nature/nature-2.jpg
+  - path: wild/01_bobbyG.jpg
     meta:
-      title: Nature scene 2
-      description: Serene natural landscape capturing the essence of wilderness.
+      title: Bobby G
+      description: 'Not an action shot, but it looks ready!'
       collections:
-        - nature
+        - wild
     exif: {}
-  - path: nature/nature-3.jpg
+  - path: wild/02_Zknife.png
     meta:
-      title: Nature scene 3
-      description: Breathtaking natural vista showcasing environmental beauty.
+      title: Z-knife
+      description: 'Where it is supposed to be.'
       collections:
+        - wild
+    exif: {}
+  - path: wild/03_gallery.jpg
+    meta:
+      title: Elk
+      description: 'At work on an elk'
+      collections:
+        - wild
+    exif: {}
+  - path: wild/04_gallery.jpg
+    meta:
+      title: Palo Alto
+      description: 'Palo Alto helping to provide food.'
+      collections:
+        - wild
+    exif: {}
+  - path: wild/05_gallery.jpg
+    meta:
+      title: Cocobolo Carving
+      description: 'Cocobolo carving at work.'
+      collections:
+        - wild
         - featured
-        - nature
     exif: {}
-  - path: nature/nature-5.jpg
+  - path: wild/06_gallery.jpeg
     meta:
-      title: Nature scene 5
-      description: Natural landscape showing the raw beauty of the environment.
+      title: Fishing
+      description: 'Fishing'
       collections:
-        - nature
+        - wild
     exif: {}
-  - path: nature/nature-7.jpg
+  - path: wild/07_1622.png
     meta:
-      title: Nature scene 7
-      description: Stunning natural landscape capturing environmental beauty.
+      title: boat
+      description: 'More fishing'
       collections:
-        - featured
-        - nature
+        - wild
     exif: {}
-  - path: nature/nature-8.jpg
+  - path: wild/08_gallery.jpg
     meta:
-      title: Nature scene 8
-      description: Beautiful natural vista showcasing environmental wonder.
+      title: Knife At Use
+      description: 'Nice one!'
       collections:
-        - nature
+        - wild
     exif: {}
-  - path: nature/L1002174.jpg
+  - path: more/gallery1.avif
     meta:
-      title: Travel scene 6
-      description: null
-      collections:
-        - featured
-        - nature
-    exif:
-      captureDate: 2025-03-27T10:35:21.000Z
-      fNumber: 8
-      focalLength: 28
-      iso: 100
-      model: LEICA Q3
-      shutterSpeed: 1250
-      lensModel: SUMMILUX 1:1.7/28 ASPH.
-  - path: nature/nature-10.jpg
-    meta:
-      title: Nature scene 10
-      description: Majestic natural landscape displaying environmental splendor.
-      collections:
-        - nature
-    exif: {}
-  - path: street/stree-1.jpg
-    meta:
-      title: Street photography 1
-      description: Urban scene capturing the essence of city life.
-      collections:
-        - featured
-        - street
-    exif: {}
-  - path: travel/travel-1.jpg
-    meta:
-      title: Travel scene 1
-      description: Journey through remarkable destinations.
-      collections:
-        - featured
-        - travel
-    exif: {}
-  - path: nature/nature-1.jpg
-    meta:
-      title: Nature 1
+      title: Gallery 1
       description: ''
       collections:
-        - nature
+        - more
+    exif: {}  
+  - path: more/gallery2.avif
+    meta:
+      title: Gallery 2
+      description: ''
+      collections:
+        - more
+    exif: {}  
+  - path : more/gallery3.avif
+    meta:
+      title: Gallery 3
+      description: ''
+      collections:
+        - more
     exif: {}
+  - path: more/gallery4.avif
+    meta:
+      title: Gallery 4
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery5.avif
+    meta:
+      title: Gallery 5
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery6.avif
+    meta:
+      title: Gallery 6
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery7.avif
+    meta:
+      title: Gallery 7
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery8.avif
+    meta:
+      title: Gallery 8
+      description: ''
+      collections:
+        - more
+        - featured
+    exif: {}
+  - path: more/gallery9.avif
+    meta:
+      title: Gallery 9
+      description: ''
+      collections:
+        - more
+        - featured
+    exif: {}
+  - path: more/gallery10.avif
+    meta:
+      title: Gallery 10
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery11.avif
+    meta:
+      title: Gallery 11
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery12.avif
+    meta:
+      title: Gallery 12
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery13.avif
+    meta:
+      title: Gallery 13
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery14.avif
+    meta:
+      title: Gallery 14
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery15.avif
+    meta:
+      title: Gallery 15
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery16.avif
+    meta:
+      title: Gallery 16
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery17.avif
+    meta:
+      title: Gallery 17
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery18.avif
+    meta:
+      title: Gallery 18
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery19.avif
+    meta:
+      title: Gallery 19
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery20.avif
+    meta:
+      title: Gallery 20
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery21.avif
+    meta:
+      title: Gallery 21
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery22.avif
+    meta:
+      title: Gallery 22
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery23.avif
+    meta:
+      title: Gallery 23
+      description: ''
+      collections:
+        - more
+        - featured
+    exif: {}
+  - path: more/gallery24.avif
+    meta:
+      title: Gallery 24
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery25.avif
+    meta:
+      title: Gallery 25
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery26.avif
+    meta:
+      title: Gallery 26
+      description: ''
+      collections:
+        - more
+        - featured
+    exif: {}
+  - path: more/gallery27.avif
+    meta:
+      title: Gallery 27
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery28.avif
+    meta:
+      title: Gallery 28
+      description: ''
+      collections:
+        - more
+        - featured
+    exif: {}
+  - path: more/gallery29.avif
+    meta:
+      title: Gallery 29
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery30.avif
+    meta:
+      title: Gallery 30
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery31.avif
+    meta:
+      title: Gallery 31
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery32.avif
+    meta:
+      title: Gallery 32
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery33.avif
+    meta:
+      title: Gallery 33
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery34.avif
+    meta:
+      title: Gallery 34
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery35.avif
+    meta:
+      title: Gallery 35
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery36.avif
+    meta:
+      title: Gallery 36
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: more/gallery37.avif
+    meta:
+      title: Gallery 37
+      description: ''
+      collections:
+        - more
+    exif: {}
+  - path: available/antler1.jpg
+    meta:
+      title: AEB-L & Deer Antler Paring
+      description: 'Here is a hidden tang paring knife of AEB-L with a deer antler handle and Ironwood cap. It''s very sharp/thin and ready to work in the kitchen.'
+      price: "$160"
+      knifeId: antler
+      isFeature: true
+      collections:
+        - available 
+        #- featured
+  - path: available/antler2.jpg
+    meta:
+      title: AEB-L & Deer Antler Paring - Side
+      knifeId: antler
+      collections: []
+  - path: available/batchplus-1.avif
+    meta:
+      title: Batch of Pairings and One Slicer
+      description: 'This is a batch of kitchen knives in flat ground handrubbed D2 and various handle materials. From L to R, Dymondwood, Cocobolo, Bloodwood (the Koa on the far L is not available). 140 each for the pairing, 150 for the slicer. In the bloodwood and dymondwood I''ve ground finger grooves. Thanks for looking! THE ONLY ONE LEFT IS THE COCOBOLO SLICER. IT HAS AN INDIVIDUAL PHOTO'
+      price: "$140"
+      knifeId: batchplus
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/batchplus-2.avif
+    meta:
+      title: Batch of Pairings and One Slicer - Side
+      knifeId: batchplus
+      collections: []
+  - path: available/chef.avif
+    meta:
+      title: Chef in AEB-L and Dymalux
+      description: 'Hollow ground chef in Walnut Dymalux (Birch laminate).'
+      price: "$240"
+      knifeId: chef1
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/chef2.avif
+    meta:
+      title: Chef in AEB-L, Burnt Orange Micarta
+      description: "Burnt Orange Micarta and a flat, machine finished grind. $240 with free shipping in the lower 48.  This one is a bit thicker than the others at the edge. All of them are sharpened at a 15 degree angle. All of these chef knives were waterjet to save the first step of cutting/grinding out from bar stock and marking holes - everything else is hand done."
+      price: "$240"
+      knifeId: chef2
+      isFeature: true
+      collections: 
+        - available
+        #- featured
+  - path: available/chef3-1.avif
+    meta:
+      title: Chef/Utility in Purple G10
+      description: 'Thin hollow grind. No torque, frozen meat, or bones on thin blades! Or dishwashers.'
+      price: "$240"
+      knifeId: chef3
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/chef3-2.avif
+    meta:
+      title: Chef/Utility in Purple G10 - Side
+      knifeId: chef3
+      collections: []
+  - path: available/chef4-1.avif
+    meta:
+      title: Chef in AEB-L and Dymondwood
+      description: 'Another Chef, just shy of 12in OAL in vertically flat ground AEB-L and Dymondwood, especially thin and sharp. $190 + free shipping (whenever I say free shipping, I mean free shipping within the lower 48). All of the chef knives I currently have available (except this one) were waterjet to save the first step of cutting/grinding out from bar stock and marking holes - everything else is hand done.'
+      price: "$200"
+      knifeId: chef4
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/chef4-2.avif
+    meta:
+      title: Chef in AEB-L and Dymondwood - Side
+      knifeId: chef4
+      collections: []
+  - path: available/edc-1.avif
+    meta:
+      title: 7inch EDC in Ironwood
+      description: '7in knife for every day carry in AEB-L and Surinam Ironwood. Let me know if you want more information. Add suggested Tek-Lok or Ulti-Clip available for $15.'
+      price: "$185"
+      knifeId: edc
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/edc-2.avif
+    meta:
+      title: 7inch EDC in Ironwood
+      knifeId: edc
+      collections: []
+  - path: available/gunstock-1.avif
+    meta:
+      title: Gunstock Trapper
+      description: 'Gunstock Zulu Spear slipjoint in AEB-L blade and spring, 304 dovetailed bolsters, 416 pins, Ti liners, and Camel bone covers. Blade is free hand hollow ground with unsharpened swedge.'
+      price: "$380"
+      knifeId: gunstock
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/gunstock-2.avif
+    meta:
+      title: Gunstock Trapper - Side 1
+      knifeId: gunstock
+      collections: []
+  - path: available/gunstock-3.avif
+    meta:
+      title: Gunstock Trapper - Side 2
+      knifeId: gunstock
+      collections: []
+  - path: available/kephart-1.jpg
+    meta:
+      title: Kephart in AEB-L and Voltage Regulator Micarta
+      description: 'Kephart in AEB-L and voltage regulator micarta finished up with a leather sheath, turned out nice! Will come with the leather sheath and a kydex sheath that will scratch up the blade, which will be left up to the owner to decide whether he wants to use it or not. Scales flare out near the ricasso like the original kepharts did. Convex grind, pins are bronze, handle material is what I think is micarta from a place I worked a few years ago, from the refurbishment of an old voltage regulator.'
+      price: "$295"
+      knifeId: kephart
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/kephart-2.jpg
+    meta:
+      title: Kephart - Side 1
+      knifeId: kephart
+      collections: []
+  - path: available/kephart-3.avif
+    meta:
+      title: Kephart - Side 2
+      knifeId: kephart
+      collections: []
+  - path: available/knyfelish-1.jpg
+    meta:
+      title: Knyfelish in AEB-L and Dymalux
+      description: 'Kynifelish in flat ground, hand rubbed AEB-L and Dymalux (Birch Laminate). Additional $15 for tek-lok or ulti-clip if you want to pocket or belt carry. Do you see those perfect 15 degree sharpening bevels? This is one of the first knives that I''ve been able to sharpen to a consistent, known angle and I''m a little excited about it! This is a pretty thin and slicey knife with distal taper (cross section thins from ricasso to tip) and 3/32in at the at the ricasso (right behind the plunge cuts). 9in OAL.'
+      price: "$230"
+      knifeId: knyfelish
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/knyfelish-2.avif
+    meta:
+      title: Knyfelish - Side 1
+      knifeId: knyfelish
+      collections: []
+  - path: available/lightutility.avif
+    meta:
+      title: Light Utility/Paring, AEB-L and Koa
+      description: 'Paring or light utility in machine finished AEB-L and Koa, both scales from the same piece of wood, just one heartwood and the other sapwood.'
+      price: "$165"
+      knifeId: lightutil
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/lightutility2.jpg
+    meta:
+      title: Light Utility - Side
+      knifeId: lightutil
+      collections: []
+  - path: available/lockback-1.avif
+    meta:
+      title: Lockback, AEB-L, Ti, Ironwood
+      description: "Last lockback of a run of three I started working on a couple years ago. AEB-L blade, bar, and spring, really nice Ironwood, Ti liners which I anodized to a gold color, ss hardware. I've been carrying the prototype for this pattern essentially every day for 2.5 yrs, have been able to make some small improvements, and am very happy with it. Here is a video of assembling it: https://www.youtube.com/watch?v=pcegSqxlOBE. I designed it in SolidWorks, waterjetted the blade, spring, lockbar and liners, surface ground and milled the blade, and lathed down the barrel pivots at my school shop and did everything else here at my home shop. Thanks for looking."
+      price: "$465"
+      knifeId: lockback
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/lockback-2.avif
+    meta:
+      title: Lockback - Side 1
+      knifeId: lockback
+      collections: []
+  - path: available/lockback-3.avif
+    meta:
+      title: Lockback - Side 2
+      knifeId: lockback
+      collections: []
+  - path: available/lockback-4.avif
+    meta:
+      title: Lockback Side 3
+      knifeId: lockback
+      collections: []
+  - path: available/lockbackm-1.avif
+    meta:
+      title: Lockback in AEB-L and Micarta
+      description: 'Lockback in AEB-L, vintage micarta (note how the coloration changes from side to side, due to oxidation of the material), Ti liners which I anodized for the first time to a blue/purple colour, ss hardware. I''ve been carrying the prototype for this pattern essentially every day for 1.5 yrs as of this writing, have been able to make some small improvements, and am very happy with it. I designed it in SolidWorks, waterjetted the blade, spring, lockbar and liners, surface ground and milled the blade, and lathed down the barrel pivots at my school shop and did everything else here at my home shop. Thanks for looking!'
+      price: "$440"
+      knifeId: lockbackm
+      isFeature: true
+      collections:
+        - available
+        - featured
+  - path: available/lockbackm-2.avif
+    meta:
+      title: Lockback M - Side 1
+      knifeId: lockbackm
+      collections: []
+  - path: available/lockbackm-3.avif
+    meta:
+      title: Lockback M - Side 2
+      knifeId: lockbackm
+      collections: []
+  - path: available/longdrop-1.jpg
+    meta:
+      title: Long Drop Point Hunter
+      description: 'Finished up this long drop point hunter, enjoyed working on it and trying some new things. Osage Orange, D2 tool steel (live etched, hollow ground), and an engraved copper guard. Taco handstamped veg. tanned leather sheath. 10.75 inches OAL.'
+      price: "$335"
+      knifeId: longdrop
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/longdrop-2.jpg
+    meta:
+      title: long drop 2
+      knifeId: longdrop
+      collections: []
+  - path: available/longdrop-3.jpg
+    meta:
+      title: longdrop 3
+      knifeId: longdrop
+      collections: []
+  - path: available/longdrop-4.jpg
+    meta:
+      title: longdrop 4
+      knifeId: longdrop
+      collections: []
+  - path: available/longlight-1.jpg
+    meta:
+      title: A Long Hunter And A Light Utility
+      description: 'Here is a pair I enjoyed making. A long hunter/slicer and a light utility, both in flat ground, hand rubbed AEB-L and OD canvas micarta with veggie tan sheaths. They are available for 220 for the Long Hunter and 180 for the Light Utility. Thanks for looking! The Long Hunter is 9.75in OAL and the Light Utility is just under 7in. The tangs were sandblasted before being bonded with West Systems epoxy. The pins are bronze. These both have convex secondary edges. The LU is a very light knife, made of 1/16 stock, so it is very thin and slicey, but is not suited for rough use. Handmade, handstitched taco sheaths for RH carry. Wickett and Craig 8-10oz, oiled with olive oil.'
+      price: "$400"
+      knifeId: longlight
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/longlight-2.jpg
+    meta:
+      title: Long Hunter 2
+      knifeId: longlight
+      collections: []
+  - path: available/longlight-3.jpg
+    meta:
+      title: Long Hunter 3
+      knifeId: longlight
+      collections: []
+  - path: available/longlight-4.jpg
+    meta:
+      title: Long Hunter 4
+      knifeId: longlight
+      collections: []
+  - path: available/nessmuk-1.avif
+    meta:
+      title: Nessmuk and Palo Alto in D2 and Nat. Micarta
+      description: 'This is the first Nessmuk I''ve ever made. I really like the shape. It is also the 100th knife I''ve made and the final picture is it with the first "knife" I ever made. D2, tapered tang, Natural Micarta, brass, hollow ground machine finished bevels, satin flats. Both very nice knives. Ground thin. 160 for the Palo Alto, 200 for the Nessmuk.'
+      price: "$160"
+      knifeId: nessmuk
+      isFeature: true
+      collections:
+        - available
+        - featured
+  - path: available/nessmuk-2.avif
+    meta:
+      title: Nessmuk 2
+      knifeId: nessmuk
+      collections: []
+  - path: available/nessmuk-3.avif
+    meta:
+      title: Nessmuk 3
+      knifeId: nessmuk
+      collections: []
+  - path: available/nessmuk-4.avif
+    meta:
+      title: Nessmuk 4
+      knifeId: nessmuk
+      collections: []
+  - path: available/partialtang1.jpg
+    meta:
+      title: Partial Tang Beaver Skinner in Osage Orange
+      description: 'Here is a beaver skinner with a partial tang handle, which is something I’ve never done before in this way. I think it gives it a more traditional/older look and pairs well with the Osage Orange handle. Razor sharp up and around for good fleshing, and no point so you won''t poke the hide.'
+      price: "$235"
+      knifeId: tang
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/partialtang2.jpg
+    meta:
+      title: tang 2
+      knifeId: tang
+      collections: []
+  - path: available/santoku.avif
+    meta:
+      title: Santoku in Red/White/Blue G10
+      description: 'Red/White/Blue G10 and a shorter, more santokuish blade. Let me know if you want to see more pictures or have any questions.'
+      price: "$245"
+      knifeId: santoku
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/spear-1.avif
+    meta:
+      title: Spear Pointed Chef in Red/White/Blue G10
+      description: 'Thin flat ground, machine finished. I don''t make many knives with handles this bright. Ready to perform in the kitchen. All of these chef knives were waterjet to save the first step of cutting/grinding out from bar stock and marking holes - everything else is hand done.'
+      price: "$245"
+      knifeId: spear
+      isFeature: true
+      collections:
+        - available
+        #- featured
+  - path: available/spear-2.avif
+    meta:
+      title: spear 2
+      knifeId: spear
+      collections: []

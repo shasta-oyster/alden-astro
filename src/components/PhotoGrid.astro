@@ -36,7 +36,9 @@ for (const img of allImages) {
 				data-gallery="gallery1"
 				data-type="image"
 				data-glightbox={
-					!isAvailable && image.description ? `title: ${image.description}` : undefined
+					!isAvailable && image.description
+						? `description: ${image.description}`
+						: undefined
 				}
 				data-knife-id={image.knifeId}
 				data-title={image.title}
