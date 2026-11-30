@@ -3,8 +3,6 @@ collections:
     name: In the Wild
   - id: available
     name: Available
-  - id: more
-    name: More
 images:
   - path: wild/01_bobbyG.jpg
     meta:
@@ -67,57 +65,49 @@ images:
     meta:
       title: Gallery 1
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}  
   - path: more/gallery2.avif
     meta:
       title: Gallery 2
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}  
   - path : more/gallery3.avif
     meta:
       title: Gallery 3
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery4.avif
     meta:
       title: Gallery 4
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery5.avif
     meta:
       title: Gallery 5
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery6.avif
     meta:
       title: Gallery 6
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery7.avif
     meta:
       title: Gallery 7
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery8.avif
     meta:
       title: Gallery 8
       description: ''
       collections:
-        - more
         - featured
     exif: {}
   - path: more/gallery9.avif
@@ -125,207 +115,178 @@ images:
       title: Gallery 9
       description: ''
       collections:
-        - more
         - featured
     exif: {}
   - path: more/gallery10.avif
     meta:
       title: Gallery 10
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery11.avif
     meta:
       title: Gallery 11
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery12.avif
     meta:
       title: Gallery 12
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery13.avif
     meta:
       title: Gallery 13
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery14.avif
     meta:
       title: Gallery 14
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery15.avif
     meta:
       title: Gallery 15
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery16.avif
     meta:
       title: Gallery 16
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery17.avif
     meta:
       title: Gallery 17
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery18.avif
     meta:
       title: Gallery 18
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery19.avif
     meta:
       title: Gallery 19
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery20.avif
     meta:
       title: Gallery 20
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery21.avif
     meta:
       title: Gallery 21
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery22.avif
     meta:
       title: Gallery 22
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery23.avif
     meta:
       title: Gallery 23
       description: ''
       collections:
-        - more
         - featured
     exif: {}
   - path: more/gallery24.avif
     meta:
       title: Gallery 24
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery25.avif
     meta:
       title: Gallery 25
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery26.avif
     meta:
       title: Gallery 26
       description: ''
       collections:
-        - more
         - featured
     exif: {}
   - path: more/gallery27.avif
     meta:
       title: Gallery 27
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery28.avif
     meta:
       title: Gallery 28
       description: ''
       collections:
-        - more
         - featured
     exif: {}
   - path: more/gallery29.avif
     meta:
       title: Gallery 29
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery30.avif
     meta:
       title: Gallery 30
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery31.avif
     meta:
       title: Gallery 31
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery32.avif
     meta:
       title: Gallery 32
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery33.avif
     meta:
       title: Gallery 33
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery34.avif
     meta:
       title: Gallery 34
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery35.avif
     meta:
       title: Gallery 35
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery36.avif
     meta:
       title: Gallery 36
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: more/gallery37.avif
     meta:
       title: Gallery 37
       description: ''
-      collections:
-        - more
+      collections: []
     exif: {}
   - path: available/antler1.jpg
     meta:
