@@ -64,56 +64,56 @@ images:
   - path: more/gallery1.avif
     meta:
       title: Gallery 1
-      description: ''
+      description: 'Group Photo 1'
       collections: []
     exif: {}  
   - path: more/gallery2.avif
     meta:
       title: Gallery 2
-      description: ''
+      description: 'Dymondwood Paring'
       collections: []
     exif: {}  
   - path : more/gallery3.avif
     meta:
       title: Gallery 3
-      description: ''
+      description: 'Cocobolo Paring'
       collections: []
     exif: {}
   - path: more/gallery4.avif
     meta:
       title: Gallery 4
-      description: ''
+      description: 'Bloodwood Paring'
       collections: []
     exif: {}
   - path: more/gallery5.avif
     meta:
       title: Gallery 5
-      description: ''
+      description: 'Cocobolo Carving'
       collections: []
     exif: {}
   - path: more/gallery6.avif
     meta:
       title: Gallery 6
-      description: ''
+      description: 'First in a batch of parings, D2 and Koa'
       collections: []
     exif: {}
   - path: more/gallery7.avif
     meta:
       title: Gallery 7
-      description: ''
+      description: 'Clip point MC in 440c and micarta. I think these two are the onl MCs I''ve ever handrubbed. I''ve made a few more, but they were machine finished.'
       collections: []
     exif: {}
   - path: more/gallery8.avif
     meta:
       title: Gallery 8
-      description: ''
+      description: 'Drop point MC in 440c and OD micarta.'
       collections:
         - featured
     exif: {}
   - path: more/gallery9.avif
     meta:
       title: Gallery 9
-      description: ''
+      description: 'My first frame handled bowie, in 440css, 416ss, caribou antler, and BR wood spacers. Quite the piece, and effort, with, if I remember right, 20 pieces?'
       collections:
         - featured
     exif: {}
@@ -126,111 +126,111 @@ images:
   - path: more/gallery11.avif
     meta:
       title: Gallery 11
-      description: ''
+      description: 'Carving knife in 440c Cocobolo.'
       collections: []
     exif: {}
   - path: more/gallery12.avif
     meta:
       title: Gallery 12
-      description: ''
+      description: 'Knife Model in machine finished 440c and Brazilian Rosewood.'
       collections: []
     exif: {}
   - path: more/gallery13.avif
     meta:
       title: Gallery 13
-      description: ''
+      description: 'Knife Model in handrubbed then etched with an etching machine 440c and African Blackwood.'
       collections: []
     exif: {}
   - path: more/gallery14.avif
     meta:
       title: Gallery 14
-      description: ''
+      description: 'Classic Hunter in handrubbed D2, brass, and either Walnut of Maple'
       collections: []
     exif: {}
   - path: more/gallery15.avif
     meta:
       title: Gallery 15
-      description: ''
+      description: 'Paring in D2 and Ironwood'
       collections: []
     exif: {}
   - path: more/gallery16.avif
     meta:
       title: Gallery 16
-      description: ''
+      description: 'Paring in D2 and black canvas micarta'
       collections: []
     exif: {}
   - path: more/gallery17.avif
     meta:
       title: Gallery 17
-      description: ''
+      description: 'Cliff''s Bowie in D2, zebrawood, and brass. 11.5 in. OAL.'
       collections: []
     exif: {}
   - path: more/gallery18.avif
     meta:
       title: Gallery 18
-      description: ''
+      description: 'Large paring in 440c, black micarta, and brass.'
       collections: []
     exif: {}
   - path: more/gallery19.avif
     meta:
       title: Gallery 19
-      description: ''
+      description: 'Knife in D2, brass, and zebra wood.'
       collections: []
     exif: {}
   - path: more/gallery20.avif
     meta:
       title: Gallery 20
-      description: ''
+      description: 'Clip point hunter in D2, 416ss, brass, and Brazilian Rosewood.'
       collections: []
     exif: {}
   - path: more/gallery21.avif
     meta:
       title: Gallery 21
-      description: ''
+      description: 'Knife in slightly patina''d D2, brass, and Bloodwood.'
       collections: []
     exif: {}
   - path: more/gallery22.avif
     meta:
       title: Gallery 22
-      description: ''
+      description: 'Custom clip point hunter in D2, Brass, Cocobolo, Brazilian Rosewood, and Black Micarta.'
       collections: []
     exif: {}
   - path: more/gallery23.avif
     meta:
       title: Gallery 23
-      description: ''
+      description: 'Classic hunter in D2, brass, and Cocobolo.'
       collections:
         - featured
     exif: {}
   - path: more/gallery24.avif
     meta:
       title: Gallery 24
-      description: ''
+      description: 'Classic hunter in D2, brass, and Lacewood.'
       collections: []
     exif: {}
   - path: more/gallery25.avif
     meta:
       title: Gallery 25
-      description: ''
+      description: 'Clip point hunter in 1075, Brass, and Natural Micarta.'
       collections: []
     exif: {}
   - path: more/gallery26.avif
     meta:
       title: Gallery 26
-      description: ''
+      description: 'Large Caribou hunter in 1075, Brass, and Caribou Antler.'
       collections:
         - featured
     exif: {}
   - path: more/gallery27.avif
     meta:
       title: Gallery 27
-      description: ''
+      description: 'Paring knife from Gary Kelley who made the blade, and I did the handle. 440c, dymondwood, 304 ss pins.'
       collections: []
     exif: {}
   - path: more/gallery28.avif
     meta:
       title: Gallery 28
-      description: ''
+      description: 'Dagger based off of Gerber''s Mark II. 1075 with mustard patina, 416 ss dovetailed bolsters, black canvas micarta, seven brass 1/8 in. pins.'
       collections:
         - featured
     exif: {}
@@ -243,49 +243,49 @@ images:
   - path: more/gallery30.avif
     meta:
       title: Gallery 30
-      description: ''
+      description: 'MC in D2 and Brazilian Rosewood'
       collections: []
     exif: {}
   - path: more/gallery31.avif
     meta:
       title: Gallery 31
-      description: ''
+      description: 'PA in mustard patina''d 1080 and koa.'
       collections: []
     exif: {}
   - path: more/gallery32.avif
     meta:
       title: Gallery 32
-      description: ''
+      description: 'PA in D2 and maple.'
       collections: []
     exif: {}
   - path: more/gallery33.avif
     meta:
       title: Gallery 33
-      description: ''
+      description: 'PA in D2 and koa.'
       collections: []
     exif: {}
   - path: more/gallery34.avif
     meta:
       title: Gallery 34
-      description: ''
+      description: 'MC in stonewashed 1080 and purpleheart.'
       collections: []
     exif: {}
   - path: more/gallery35.avif
     meta:
       title: Gallery 35
-      description: ''
+      description: 'Palo Alto in D2 and natural micarta.'
       collections: []
     exif: {}
   - path: more/gallery36.avif
     meta:
       title: Gallery 36
-      description: ''
+      description: 'Murray Carter neck knife in stonewashed 1080 and maple.'
       collections: []
     exif: {}
   - path: more/gallery37.avif
     meta:
       title: Gallery 37
-      description: ''
+      description: 'Caribou Custom hunter in 1075 and Caribou. I have a WIP in the INFO section on how I made this knife.'
       collections: []
     exif: {}
   - path: available/antler1.jpg
@@ -616,7 +616,7 @@ images:
   - path: more/photo1.jpg
     meta:
       title: Photo 1
-      description: ''
+      description: 'Kephart Volt'
       collections: []
   - path: more/photo2.jpg
     meta:
@@ -636,7 +636,7 @@ images:
   - path: more/photo5.jpg
     meta:
       title: Photo 5
-      description: ''
+      description: 'Walnut Chef'
       collections: []
   - path: more/photo6.jpg
     meta:
