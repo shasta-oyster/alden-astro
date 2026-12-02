@@ -50,29 +50,19 @@ export async function setupGallery() {
 	if (typeof document === 'undefined') return;
 
 	const container = document.getElementById('photo-grid');
-	if (!container) {
-		console.error('Photo grid container not found.');
-		return;
-	}
+	if (!container) return;
 
 	const imageLinks = Array.from(container.querySelectorAll('.photo-item')) as HTMLElement[];
+	if (imageLinks.length === 0) return;
 
-	if (imageLinks.length === 0) {
-		console.warn('No images found inside the photo grid.');
-		return;
-	}
+	const imageElements = Array.from(container.querySelectorAll('img')) as HTMLImageElement[];
 
-	// Wait for all images to load
-	const imageElements = await waitForImagesToLoad(container);
-
-	// Get actual image dimensions after loading
+	// Use the width/height attributes Astro already emitted — no need to wait for downloads
 	const layout = createLayoutFor(imageElements, container);
-	console.log('Generated layout:', layout);
 
 	applyImagesStyleBasedOnLayout(imageLinks, layout);
 	applyContainerStyleBasedOnLayout(container, layout);
 
-	// Initialize GLightbox
 	GLightbox({
 		selector: '.glightbox',
 		openEffect: 'zoom',
@@ -87,17 +77,16 @@ function createLayoutFor(
 	container: HTMLElement,
 ): JustifiedLayoutResult {
 	const imageSizes = imageElements.map((img) => ({
-		width: img.naturalWidth || img.width || 300,
-		height: img.naturalHeight || img.height || 200,
+		width: Number(img.getAttribute('width')) || img.naturalWidth || 300,
+		height: Number(img.getAttribute('height')) || img.naturalHeight || 200,
 	}));
 
-	const layout = justifiedLayout(imageSizes, {
+	return justifiedLayout(imageSizes, {
 		containerWidth: container.clientWidth || window.innerWidth,
 		targetRowHeight: 300,
 		boxSpacing: 10,
 		containerPadding: 0,
 	});
-	return layout;
 }
 
 async function waitForImagesToLoad(container: HTMLElement) {
